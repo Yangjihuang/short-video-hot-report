@@ -1,0 +1,43 @@
+﻿<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>短视频每日热点报告归档</title>
+  <style>
+    :root { --bg:#eef2ee; --ink:#111615; --muted:#66706b; --line:#cfd8d2; --panel:#fbfcfa; --accent:#c64b2d; }
+    * { box-sizing: border-box; }
+    body { margin:0; background:linear-gradient(180deg,#e8eee9 0,var(--bg) 360px,#f5f7f4 100%); color:var(--ink); font:15px/1.62 "Microsoft YaHei", "PingFang SC", "Segoe UI", Arial, sans-serif; }
+    main { max-width: 960px; margin: 0 auto; padding: 36px 22px 68px; }
+    header { border-bottom:1px solid #9aa7a0; padding-bottom:24px; margin-bottom:16px; }
+    a { color: inherit; text-decoration: none; }
+    .back { display:inline-flex; border:1px solid var(--line); border-radius:8px; padding:7px 12px; background:rgba(251,252,250,.82); margin-bottom:26px; }
+    h1 { margin:0; font-size:clamp(36px,6vw,66px); line-height:.98; letter-spacing:0; font-weight:950; }
+    p { color:var(--muted); max-width:660px; }
+    .list { display:grid; gap:12px; }
+    .item { display:grid; grid-template-columns: 126px 1fr auto; gap:14px; align-items:center; background:rgba(251,252,250,.9); border:1px solid var(--line); border-radius:10px; padding:18px; box-shadow:0 1px 0 rgba(17,22,21,.04); }
+    .date { font-weight:950; color:var(--accent); font-variant-numeric:tabular-nums; }
+    .title { font-weight:900; }
+    .open { border:1px solid #111615; border-radius:8px; padding:7px 12px; background:#111615; color:#fff; }
+    @media (max-width:680px){ .item{grid-template-columns:1fr;} .open{width:max-content;} }
+  </style>
+</head>
+<body>
+  <main>
+    <a class="back" href="/short-video-hot-report/">返回最新日报</a>
+    <header>
+      <h1>近 7 天日报归档</h1>
+      <p>这里保留最近 7 天的短视频热点拍摄决策单。每天更新时，首页显示最新日报，旧日报自动进入这里。</p>
+    </header>
+    <section class="list" aria-label="日报归档列表">
+      <a class="item" href="/short-video-hot-report/reports/2026-07-14.html">
+        <span class="date">2026-07-14</span>
+        <span class="title">短视频每日热点拍摄决策单</span>
+        <span class="open">打开</span>
+      </a>
+    </section>
+  </main>
+</body>
+</html>
+
+

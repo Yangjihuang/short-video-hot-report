@@ -1,0 +1,408 @@
+﻿<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>短视频每日热点拍摄决策单｜2026-07-14</title>
+  <style>
+    :root {
+      --bg: #eef2ee;
+      --paper: #f8faf7;
+      --ink: #111615;
+      --muted: #66706b;
+      --faint: #87928c;
+      --line: #cfd8d2;
+      --line-strong: #9aa7a0;
+      --panel: #fbfcfa;
+      --soft: #e5ebe6;
+      --accent: #c64b2d;
+      --accent-soft: #f0d9cf;
+      --green: #245c4d;
+      --amber: #966122;
+      --shadow: 0 1px 0 rgba(17,22,21,.04), 0 18px 42px rgba(17,22,21,.06);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background:
+        linear-gradient(180deg, #e8eee9 0, var(--bg) 360px, #f5f7f4 100%),
+        var(--bg);
+      color: var(--ink);
+      font: 15px/1.62 "Microsoft YaHei", "PingFang SC", "Segoe UI", Arial, sans-serif;
+      text-rendering: optimizeLegibility;
+    }
+    a { color: var(--green); text-decoration: none; border-bottom: 1px solid rgba(36,92,77,.28); }
+    .page { max-width: 1240px; margin: 0 auto; padding: 24px 24px 64px; }
+    .archive-strip {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 16px 24px 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      color: #394540;
+      font-size: 13px;
+    }
+    .archive-strip a {
+      border: 1px solid rgba(154,167,160,.58);
+      border-radius: 8px;
+      padding: 7px 11px;
+      background: rgba(248,250,247,.72);
+      color: #394540;
+      text-decoration: none;
+    }
+    .archive-strip .archive-brand {
+      border-color: transparent;
+      background: transparent;
+      padding-left: 0;
+      font-weight: 900;
+      letter-spacing: .02em;
+      color: var(--ink);
+    }
+    .archive-links { display: flex; flex-wrap: wrap; gap: 8px; justify-content: flex-end; }
+    .archive-links a[aria-current="page"] { background: var(--ink); color: #fff; border-color: var(--ink); }
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1.18fr) minmax(340px, .82fr);
+      gap: 14px;
+      margin: 18px 0 24px;
+    }
+    .hero-main {
+      background:
+        linear-gradient(135deg, rgba(198,75,45,.18), transparent 38%),
+        linear-gradient(180deg, #17211e 0%, #101514 100%);
+      color: #fff;
+      border: 1px solid rgba(255,255,255,.12);
+      border-radius: 10px;
+      min-height: 336px;
+      padding: clamp(30px, 4.6vw, 54px);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: var(--shadow);
+      position: relative;
+      overflow: hidden;
+    }
+    .hero-main:after {
+      content: "";
+      position: absolute;
+      inset: auto 0 0 auto;
+      width: 44%;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(198,75,45,.9));
+    }
+    .kicker { margin: 0 0 16px; color: rgba(255,255,255,.62); font-size: 13px; letter-spacing: .06em; }
+    h1 {
+      margin: 0;
+      font-size: clamp(42px, 6.3vw, 76px);
+      line-height: .98;
+      letter-spacing: 0;
+      max-width: 8.6em;
+      position: relative;
+      z-index: 1;
+      font-weight: 900;
+    }
+    .hero-copy {
+      max-width: 660px;
+      margin: 34px 0 0;
+      color: rgba(255,255,255,.76);
+      font-size: 17px;
+      position: relative;
+      z-index: 1;
+    }
+    .side {
+      background: rgba(251,252,250,.84);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 18px;
+      box-shadow: var(--shadow);
+      display: grid;
+      gap: 12px;
+    }
+    .share {
+      background: #edf1ec;
+      border: 1px solid #d8e0da;
+      border-radius: 8px;
+      padding: 13px;
+      font-size: 13px;
+      color: #34423e;
+      word-break: break-all;
+    }
+    .metric-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 8px; }
+    .metric {
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 12px;
+      background: rgba(255,255,255,.62);
+    }
+    .metric strong { display: block; font-size: 34px; line-height: 1; color: var(--accent); font-weight: 950; }
+    .metric span { display: block; margin-top: 6px; color: var(--muted); font-size: 12px; }
+    nav { display: flex; flex-wrap: wrap; gap: 7px; }
+    nav a, .chip {
+      display: inline-flex;
+      align-items: center;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 5px 9px;
+      color: #394540;
+      background: rgba(255,255,255,.66);
+      font-size: 12px;
+      text-decoration: none;
+    }
+    section { margin-top: 30px; }
+    .section-head {
+      display: grid;
+      grid-template-columns: minmax(0, .92fr) minmax(260px, .62fr);
+      gap: 20px;
+      align-items: end;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--line-strong);
+      margin-bottom: 14px;
+    }
+    h2 { margin: 0; font-size: clamp(25px, 3vw, 35px); line-height: 1.08; letter-spacing: 0; font-weight: 950; }
+    .section-head p { margin: 0; max-width: 560px; text-align: right; color: var(--muted); font-size: 14px; }
+    .panel, .topic, .board, .card {
+      background: rgba(251,252,250,.9);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      box-shadow: 0 1px 0 rgba(17,22,21,.04);
+    }
+    .decision-grid { display: grid; grid-template-columns: minmax(0, 1.06fr) minmax(320px, .94fr); gap: 12px; }
+    .lead { padding: 24px; border-color: rgba(198,75,45,.42); background: linear-gradient(180deg, #fffefd, #f7f5f1); }
+    .lead h3 { margin: 12px 0 12px; font-size: clamp(28px, 3.7vw, 43px); line-height: 1.06; letter-spacing: 0; }
+    .rank {
+      display: inline-flex;
+      min-width: 42px;
+      height: 38px;
+      align-items: center;
+      justify-content: center;
+      border-radius: 8px;
+      background: var(--accent);
+      color: #fff;
+      font-weight: 950;
+      letter-spacing: .03em;
+    }
+    .stack { display: grid; gap: 10px; }
+    .card { padding: 17px; }
+    .card h3 { margin: 5px 0 8px; font-size: 20px; line-height: 1.2; }
+    .heat { color: #9f3b24; font-weight: 950; white-space: nowrap; }
+    .field-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin: 14px 0; }
+    .field { background: #edf1ec; border: 1px solid #d8e0da; border-radius: 8px; padding: 10px 11px; color: #33413c; font-size: 13px; }
+    .field b { display: block; color: var(--ink); margin-bottom: 3px; }
+    .script { background: #edf1ec; border: 1px solid #d8e0da; border-radius: 8px; padding: 12px 14px; color: #33413c; margin-top: 12px; }
+    .board { overflow: hidden; border-radius: 8px; }
+    .row { display: grid; grid-template-columns: 54px 1fr 104px 88px 88px 1.06fr; gap: 12px; padding: 13px 15px; align-items: start; }
+    .row:nth-child(even):not(.head) { background: rgba(237,241,236,.38); }
+    .row + .row { border-top: 1px solid rgba(207,216,210,.8); }
+    .row.head { background: #17211e; color: rgba(255,255,255,.74); font-size: 12px; letter-spacing: .04em; }
+    .num { font-size: 22px; color: var(--accent); font-weight: 950; line-height: 1; font-variant-numeric: tabular-nums; }
+    .topic-name { font-weight: 900; font-size: 16px; line-height: 1.32; }
+    .take { color: #3d4945; font-size: 14px; }
+    .platform-grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 12px; }
+    .panel { padding: 19px; }
+    .panel h3 { margin: 0 0 12px; font-size: 23px; line-height: 1.12; }
+    .panel ul { margin: 0; padding-left: 18px; }
+    .panel li { margin: 7px 0; }
+    .topic-list { display: grid; gap: 10px; }
+    .topic { padding: 17px; border-left: 4px solid var(--green); }
+    .topic.s { border-left-color: var(--accent); background: linear-gradient(90deg, rgba(198,75,45,.065), rgba(251,252,250,.94) 34%); }
+    .topic.a { border-left-color: var(--amber); }
+    .topic h3 { margin: 0 0 9px; font-size: 19px; line-height: 1.26; }
+    .topic p { margin: 7px 0; color: #303b37; }
+    .topic-meta { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0; }
+    .topic-meta .chip { background: #edf1ec; }
+    .tag-cloud { display: flex; flex-wrap: wrap; gap: 7px; }
+    .footer { margin-top: 30px; color: var(--muted); font-size: 13px; border-top: 1px solid var(--line); padding-top: 18px; }
+    @media (max-width: 980px) {
+      .hero, .decision-grid, .platform-grid, .section-head { grid-template-columns: 1fr; }
+      .field-grid { grid-template-columns: 1fr; }
+      .section-head p { text-align: left; margin-top: 0; }
+      .row { grid-template-columns: 44px 1fr; }
+      .row.head { display: none; }
+      .row .heat, .row .take, .row .rel, .row .risk { grid-column: 2; }
+    }
+    @media (max-width: 700px) {
+      .archive-strip { align-items: flex-start; flex-direction: column; padding: 12px 14px 0; }
+      .archive-links { justify-content: flex-start; }
+    }
+    @media (max-width: 560px) {
+      .page { padding: 16px 14px 46px; }
+      .metric-grid { grid-template-columns: 1fr; }
+      .hero-main { min-height: 310px; }
+      h1 { font-size: clamp(38px, 12vw, 58px); }
+    }
+  </style>
+</head>
+<body>
+  <div class="archive-strip">
+    <a class="archive-brand" href="/short-video-hot-report/">短视频热点日报</a>
+    <div class="archive-links" aria-label="近 7 天归档">
+      <a href="/short-video-hot-report/" aria-current="page">最新 07-14</a>
+      <a href="/short-video-hot-report/archive/">近 7 天归档</a>
+    </div>
+  </div>
+  <main class="page">
+    <header class="hero">
+      <div class="hero-main">
+        <div>
+          <p class="kicker">短视频每日热点拍摄决策单｜2026-07-14</p>
+          <h1>今天拍什么，别靠感觉。</h1>
+        </div>
+        <p class="hero-copy">这版把旧日报升级成执行单：先看今日主推，再看三平台怎么发，最后用 20 个选题池分配拍摄和备稿。</p>
+      </div>
+      <aside class="side">
+        <div class="share"><b>群发文案</b><br>短视频每日热点选题报告｜2026-07-14：https://yangjihuang.github.io/short-video-hot-report/</div>
+        <div class="metric-grid">
+          <div class="metric"><strong>5</strong><span>今日主推</span></div>
+          <div class="metric"><strong>6</strong><span>高热热点</span></div>
+          <div class="metric"><strong>8</strong><span>强相关选题</span></div>
+          <div class="metric"><strong>3</strong><span>不硬蹭红线</span></div>
+        </div>
+        <nav>
+          <a href="#today">今日决策</a><a href="#platforms">三平台</a><a href="#heat">热度榜</a><a href="#topics">20 选题</a><a href="#avoid">不硬蹭</a>
+        </nav>
+      </aside>
+    </header>
+
+    <section id="today">
+      <div class="section-head">
+        <h2>今日拍摄顺序</h2>
+        <p>优先级不是只看热度，而是热度、账号相关度、风险和可拍性一起判断。</p>
+      </div>
+      <div class="decision-grid">
+        <article class="panel lead">
+          <span class="rank">1</span>
+          <h3>台风天家庭信息核验：别让 AI 图和旧视频骗了爸妈</h3>
+          <div class="field-grid">
+            <div class="field"><b>热度值</b>91/100</div>
+            <div class="field"><b>账号相关度</b>S 级</div>
+            <div class="field"><b>风险等级</b>中，需权威来源</div>
+          </div>
+          <p><b>为什么先拍：</b>巴威动态是高热民生话题，又能自然连接家庭安全、信息核验和视频号可信叙事，比单纯追路径更适合你的账号。</p>
+          <p class="script"><b>30-60 秒脚本：</b>“台风天最危险的不只是风雨，还有群里转发的旧视频和 AI 图。”接 3 个核验动作：看发布机构、看时间地点、反搜画面。</p>
+        </article>
+        <div class="stack">
+          <article class="card"><div class="heat">热度 99｜相关度 B｜风险 中</div><h3>阿根廷队与广西洪水</h3><p>做暖新闻事实还原，不带货。适合视频号提升账号温度。</p></article>
+          <article class="card"><div class="heat">热度 93｜相关度 A｜风险 中</div><h3>仅退款维权</h3><p>转成“热点能不能带货”的方法论，不直接站队。</p></article>
+          <article class="card"><div class="heat">热度 76｜相关度 S｜风险 低</div><h3>高温睡不沉</h3><p>强相关，可接睡前放松、遮光、热敷和眼罩场景。</p></article>
+          <article class="card"><div class="heat">热度 82｜相关度 A｜风险 低</div><h3>AI 内容自检</h3><p>借 WAIC 和 AI 热度，讲健康博主如何做合规自检。</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="platforms">
+      <div class="section-head">
+        <h2>三平台发布拆法</h2>
+        <p>同一个热点拆成三种内容，不要一稿三发。</p>
+      </div>
+      <div class="platform-grid">
+        <article class="panel">
+          <h3>小红书</h3>
+          <ul>
+            <li><b>封面标题：</b>台风天别只囤货，先学会核验信息</li>
+            <li><b>笔记角度：</b>家庭准备清单 + 信息真假判断</li>
+            <li><b>收藏点：</b>3 个核验动作，4 个应急物品，1 个权威渠道清单</li>
+          </ul>
+        </article>
+        <article class="panel">
+          <h3>视频号</h3>
+          <ul>
+            <li><b>口播开头：</b>这两天群里转发的台风视频，先别急着信</li>
+            <li><b>可信来源：</b>官方气象、应急、疾控和本地发布</li>
+            <li><b>家庭转发点：</b>给爸妈看的台风信息核验方法</li>
+          </ul>
+        </article>
+        <article class="panel">
+          <h3>抖音</h3>
+          <ul>
+            <li><b>3 秒开头：</b>这类台风视频最容易骗过你</li>
+            <li><b>冲突画面：</b>旧视频、AI 图、真实预警页面对比</li>
+            <li><b>评论问题：</b>你家群里最近转过哪类天气视频？</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="heat">
+      <div class="section-head">
+        <h2>全网热点评分表</h2>
+        <p>新增账号相关度和风险等级，让热度服务决策，而不是绑架决策。</p>
+      </div>
+      <div class="board">
+        <div class="row head"><div>序号</div><div>热点</div><div>热度</div><div>相关度</div><div>风险</div><div>处理建议</div></div>
+        <div class="row"><div class="num">01</div><div class="topic-name">阿根廷队想给广西捐赠物资</div><div class="heat">99</div><div class="rel">B</div><div class="risk">中</div><div class="take">暖新闻，可拍克制事实还原，不带货。</div></div>
+        <div class="row"><div class="num">02</div><div class="topic-name">仅退款老板千里维权</div><div class="heat">93</div><div class="rel">A</div><div class="risk">中</div><div class="take">转成商家内容方法论，不直接站队。</div></div>
+        <div class="row"><div class="num">03</div><div class="topic-name">巴威动态与台风谣言</div><div class="heat">91</div><div class="rel">S</div><div class="risk">中</div><div class="take">主推，做家庭安全和信息核验。</div></div>
+        <div class="row"><div class="num">04</div><div class="topic-name">移动空调江边钓鱼</div><div class="heat">88</div><div class="rel">B</div><div class="risk">低</div><div class="take">抖音轻内容，可讲高温装备避坑。</div></div>
+        <div class="row"><div class="num">05</div><div class="topic-name">WAIC 与 AI 产业预热</div><div class="heat">82</div><div class="rel">A</div><div class="risk">低</div><div class="take">做内容生产和健康科普自检。</div></div>
+        <div class="row"><div class="num">06</div><div class="topic-name">暑期护眼和高温睡眠</div><div class="heat">76</div><div class="rel">S</div><div class="risk">低</div><div class="take">不是最热，但最适合长期转化。</div></div>
+      </div>
+    </section>
+
+    <section id="topics">
+      <div class="section-head">
+        <h2>20 个选题池</h2>
+        <p>S 级展开拍，A 级备稿，B 级作为标题和系列储备。</p>
+      </div>
+      <div class="topic-list">
+        <article class="topic s"><h3>01｜台风天家庭信息核验：别让 AI 图和旧视频骗了爸妈</h3><div class="topic-meta"><span class="chip">S</span><span class="chip">热度 91</span><span class="chip">视频号主推</span></div><p><b>脚本：</b>群里视频先别转，按发布机构、时间地点、画面反搜三步核验。</p><p><b>风险：</b>只引用权威来源。</p></article>
+        <article class="topic s"><h3>02｜高温天睡不沉：睡前 20 分钟降噪流程</h3><div class="topic-meta"><span class="chip">S</span><span class="chip">相关度 S</span><span class="chip">小红书</span></div><p><b>脚本：</b>关灯、离屏、热敷眼周、呼吸放松，讲体验不讲治疗。</p><p><b>风险：</b>不承诺改善失眠。</p></article>
+        <article class="topic s"><h3>03｜办公族眼疲劳：不是眼睛脆弱，是屏幕节奏太密</h3><div class="topic-meta"><span class="chip">S</span><span class="chip">相关度 S</span><span class="chip">小红书/抖音</span></div><p><b>脚本：</b>屏幕高度、远眺、午休遮光、睡前离屏。</p><p><b>风险：</b>不承诺治疗眼病。</p></article>
+        <article class="topic s"><h3>04｜暑假护眼：孩子眼睛最怕作息乱掉</h3><div class="topic-meta"><span class="chip">S</span><span class="chip">家长人群</span><span class="chip">视频号</span></div><p><b>脚本：</b>户外、近距离用眼、睡眠和睡前手机，四点讲清。</p><p><b>风险：</b>不承诺改善近视。</p></article>
+        <article class="topic s"><h3>05｜热点能不能带货，看这 3 点</h3><div class="topic-meta"><span class="chip">S</span><span class="chip">商家方法论</span><span class="chip">抖音</span></div><p><b>脚本：</b>关联度、情绪方向、风险边界。用仅退款事件做引子。</p><p><b>风险：</b>不评价当事人。</p></article>
+        <article class="topic a"><h3>06｜阿根廷队与广西洪水：暖新闻怎么拍得克制</h3><div class="topic-meta"><span class="chip">A</span><span class="chip">热度 99</span><span class="chip">视频号</span></div><p>适合提升账号温度，不适合植入产品。</p></article>
+        <article class="topic a"><h3>07｜AI 热点来了：健康博主如何做合规自检</h3><div class="topic-meta"><span class="chip">A</span><span class="chip">WAIC</span><span class="chip">方法论</span></div><p>借 AI 热度讲“来源、措辞、疗效边界”。</p></article>
+        <article class="topic a"><h3>08｜小红书睡前仪式感：放松感为什么越来越值钱</h3><div class="topic-meta"><span class="chip">A</span><span class="chip">轻养生</span><span class="chip">转化强</span></div><p>用生活场景讲草本、热敷和遮光体验。</p></article>
+        <article class="topic a"><h3>09｜移动空调钓鱼：高温装备别只看爽不爽</h3><div class="topic-meta"><span class="chip">A</span><span class="chip">热度 88</span><span class="chip">抖音</span></div><p>讲安全、供电、场景，不只追搞笑。</p></article>
+        <article class="topic a"><h3>10｜7 月公共卫生提醒：家庭最容易漏哪件事</h3><div class="topic-meta"><span class="chip">A</span><span class="chip">视频号</span><span class="chip">家庭健康</span></div><p>高温、蚊虫、食物安全，做权威清单。</p></article>
+        <article class="topic a"><h3>11｜视频号健康内容：少讲玄学，多讲可验证习惯</h3><div class="topic-meta"><span class="chip">A</span><span class="chip">账号定位</span><span class="chip">长期栏目</span></div><p>睡眠、饮食、运动、用眼，用家庭语言讲清。</p></article>
+        <article class="topic a"><h3>12｜AI 视频越真，健康科普越要摆来源</h3><div class="topic-meta"><span class="chip">A</span><span class="chip">合规</span><span class="chip">创作者</span></div><p>讲健康内容未来拼的不是像专家，而是可核验。</p></article>
+        <article class="topic a"><h3>13｜夏天办公桌改造：眼睛和大脑都少一点疲劳</h3><div class="topic-meta"><span class="chip">A</span><span class="chip">小红书</span><span class="chip">收藏点</span></div><p>桌面高度、光线、水杯、午休遮光。</p></article>
+        <article class="topic a"><h3>14｜学生党暑假熬夜追剧：眼睛和睡眠一起垮</h3><div class="topic-meta"><span class="chip">A</span><span class="chip">剧情</span><span class="chip">家长/学生</span></div><p>错误场景加替代流程，别恐吓。</p></article>
+        <article class="topic"><h3>15｜大新闻怎么拆成短视频：先问它和谁有关</h3><div class="topic-meta"><span class="chip">B</span><span class="chip">方法论</span></div><p>事件、人群、情绪、动作、风险五步拆。</p></article>
+        <article class="topic"><h3>16｜成年人为什么越来越需要放松许可</h3><div class="topic-meta"><span class="chip">B</span><span class="chip">情绪价值</span></div><p>适合做睡前情绪短片，表达柔软，疗效克制。</p></article>
+        <article class="topic"><h3>17｜银发人群夏季午休：短、暗、静</h3><div class="topic-meta"><span class="chip">B</span><span class="chip">视频号</span></div><p>讲家庭提醒，不涉及疾病治疗。</p></article>
+        <article class="topic"><h3>18｜夏季降温神器：别只看凉不凉</h3><div class="topic-meta"><span class="chip">B</span><span class="chip">横评</span></div><p>看耗材、收纳、供电和真实使用场景。</p></article>
+        <article class="topic"><h3>19｜手作创意为什么容易爆</h3><div class="topic-meta"><span class="chip">B</span><span class="chip">抖音方法论</span></div><p>反差、过程、低成本改造，可迁移到产品使用过程。</p></article>
+        <article class="topic"><h3>20｜今天哪些热点只适合涨粉，哪些能转化</h3><div class="topic-meta"><span class="chip">B</span><span class="chip">经营复盘</span></div><p>强关联可转化，弱关联做观点，风险热点不碰。</p></article>
+      </div>
+    </section>
+
+    <section id="series">
+      <div class="section-head"><h2>系列化追踪池</h2><p>让日报每天沉淀成固定栏目。</p></div>
+      <div class="platform-grid">
+        <article class="panel"><h3>暑期学生护眼 30 天</h3><ul><li>户外、屏幕、作息、睡前离屏。</li><li>每周做 2 条家长可转发内容。</li></ul></article>
+        <article class="panel"><h3>办公族眼疲劳自救</h3><ul><li>桌面、午休、通勤、睡前放松。</li><li>适合小红书收藏和抖音剧情。</li></ul></article>
+        <article class="panel"><h3>热点能不能结合大健康</h3><ul><li>每天挑 1 个大热点做判断。</li><li>不能自然结合就明确不蹭。</li></ul></article>
+      </div>
+    </section>
+
+    <section id="avoid">
+      <div class="section-head"><h2>不要硬蹭提醒</h2><p>这块是报告的刹车，必须每天保留。</p></div>
+      <div class="platform-grid">
+        <article class="panel"><h3>不带货</h3><ul><li>灾情、公共卫生、国际冲突。</li><li>只做权威提醒，不植入产品。</li></ul></article>
+        <article class="panel"><h3>只做方法论</h3><ul><li>AI 大会、平台规则、宏观新闻。</li><li>转成内容生产、合规、自检框架。</li></ul></article>
+        <article class="panel"><h3>可转化</h3><ul><li>睡眠、护眼、办公桌、轻养生、睡前仪式感。</li><li>讲体验和场景，不讲治疗。</li></ul></article>
+      </div>
+    </section>
+
+    <section id="tags">
+      <div class="section-head"><h2>今日话题标签</h2><p>给运营直接复制。</p></div>
+      <div class="tag-cloud">
+        <span class="chip">#台风信息核验</span><span class="chip">#家庭应急清单</span><span class="chip">#暑假护眼</span><span class="chip">#办公族眼疲劳</span>
+        <span class="chip">#高温睡眠</span><span class="chip">#睡前仪式感</span><span class="chip">#热敷眼罩</span><span class="chip">#中草药眼罩</span>
+        <span class="chip">#视频号健康科普</span><span class="chip">#小红书生活方式</span><span class="chip">#AI内容创作</span><span class="chip">#热点选题</span>
+      </div>
+    </section>
+
+    <p class="footer">来源与口径：基于 2026-07-12、2026-07-13 旧报告结构，合并 2026-07-14 已采集热点、热度值、三平台要求和新版“拍摄决策单”版式。视频号未发现公开官方热榜，本报告不冒充官方排名。</p>
+  </main>
+</body>
+</html>
+
+
+
+
+
